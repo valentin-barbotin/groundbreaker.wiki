@@ -1,6 +1,6 @@
 Les étapes pour jouer en multijoueurs:
 
-Apres que vous ayez lancer le jeu choisissez l'option "Online", apres avoir mis votre pseudo il vous sera demander de mettre l'IP du serveur qui est :127.0.0.1, puis il vous sera demander le port qui est 6800. 
+Apres que vous ayez lancer le jeu choisissez l'option "Online", apres avoir mis votre pseudo il vous sera demander de mettre l'IP du serveur qui est 127.0.0.1, puis il vous sera demander le port qui est 6800. 
 Voila vous avez rejoint votre ami, ensuite l'hôte de la session na plus qu'a lancer le jeu pour jouer.
 
 ![menu](https://user-images.githubusercontent.com/72071557/202912687-3d8a77db-7a42-4846-9006-da75a8d304d1.png)
