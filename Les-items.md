@@ -26,7 +26,7 @@ Red flamme : C'est une item très rare elle augmente de maximum la portée de vo
 
 Passe through : Cette item permet de traverser les bombes.
 
-![](https://github.com/valentinb-sixense/groundbreaker/blob/master/assets/items/pass_through.png)
+![](https://github.com/valentinb-sixense/groundbreaker/blob/develop/assets/items/pass_through.png)
 
 Bomb kick : Cette item permet de taper la bombe dans la direction opposée du joueur jusqu'a tomber sur un mur.
 ![](https://github.com/valentinb-sixense/groundbreaker/blob/master/assets/items/bomb_kick.png)
