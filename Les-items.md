@@ -1,3 +1,9 @@
+Il ya differents sortent d'items ceux qui vous donnes de l'avantage d'autre des malus.
+
+vous trouvrez les items dans le map en explosant les barilles.
+
+![](https://github.com/valentinb-sixense/groundbreaker/blob/master/assets/loot.png)
+
 Bomb : Cette item permet de faire exploser des murs et les joueurs.
 
 ![](https://github.com/valentinb-sixense/groundbreaker/blob/master/assets/items/bomb.png)
