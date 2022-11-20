@@ -1,1 +1,1 @@
-test
+Groundbreaker est un jeu qui peut se jouer en solo et en multijoueur. L'objectif du jeu est de poser des bombes est d'exploser vos adversaires.
